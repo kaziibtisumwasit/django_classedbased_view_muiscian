@@ -1,0 +1,18 @@
+{% extends 'core/base.html' %}
+{% load crispy_forms_tags %}
+
+
+{% block content %}
+
+<div class="container pt-5" style="width: 50%; margin:auto;">
+     <h3 class="text-center text-priamry">{{ title }}</h3>
+      <form method="post">
+            {% csrf_token %}
+            {{form | crispy}}
+
+            <button class="btn btn-primary">{{button}}</button>
+      </form>
+
+</div>
+
+{% endblock %}
